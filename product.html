@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toyo Toys – Products</title>
+  <meta name="description" content="Browse Toyo Toys products by category, brand, age; search, sort, compare, and download details." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-gradients" aria-hidden="true">
+    <span class="g1"></span>
+    <span class="g2"></span>
+    <span class="g3"></span>
+  </div>
+
+  <header class="site-header reveal">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">🎈</span>
+        <span class="name">Toyo <strong>Toys</strong></span>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html#hero">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="product.html">Products</a>
+        <a href="index.html#feedback">Feedback</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#location">Location</a>
+      </nav>
+      <div class="actions">
+        <button id="menuToggle" class="icon-btn menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+        <button id="wishlistBtn" class="icon-btn" title="Saved Items">❤<span class="badge" id="wishlistCount">0</span></button>
+        <button id="cartBtn" class="icon-btn" title="Cart">🛒<span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="categories" class="container section reveal">
+      <div class="section-head">
+        <h2>Categories</h2>
+        <p>Discover toys by interest and age</p>
+      </div>
+      <div id="categoryChips" class="chips"></div>
+    </section>
+
+    <section id="products" class="container section reveal">
+      <div class="section-head">
+        <h2>Featured Products</h2>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search toys…" />
+          <select id="brandFilter">
+            <option value="">All brands</option>
+            <option value="MATTEL">MATTEL</option>
+            <option value="LEGO">LEGO</option>
+            <option value="Hasbro">Hasbro</option>
+          </select>
+          <select id="ageFilter">
+            <option value="">Select age</option>
+            <option value="3+">3+</option>
+            <option value="5+">5+</option>
+            <option value="8+">8+</option>
+          </select>
+          <select id="sortSelect">
+            <option value="popular">Popularity</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div id="productGrid" class="grid"></div>
+      <div id="compareBar" class="compare-bar card" hidden>
+        <div class="info">
+          <strong id="compareCount">0</strong> selected to compare
+        </div>
+        <div class="actions">
+          <button id="compareBtn" class="btn ghost">Compare</button>
+          <button id="clearCompare" class="btn">Clear</button>
+        </div>
+      </div>
+      <div id="emptyState" class="empty" hidden>No results. Try adjusting filters.</div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="drawer" aria-hidden="true" aria-labelledby="cartTitle" role="dialog">
+    <div class="drawer-header">
+      <h3 id="cartTitle">Your Cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close">✕</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="total">
+        <span>Total:</span>
+        <strong id="cartTotal">₨0</strong>
+      </div>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <dialog id="wishlistModal" class="modal">
+    <div class="drawer-header">
+      <h3>Saved Toys</h3>
+      <button class="icon-btn" id="closeWishlist" aria-label="Close">✕</button>
+    </div>
+    <div id="wishlistItems" class="drawer-body"></div>
+  </dialog>
+
+  <dialog id="compareModal" class="modal">
+    <div class="drawer-header">
+      <h3>Compare Products</h3>
+      <form method="dialog"><button class="icon-btn" aria-label="Close">✕</button></form>
+    </div>
+    <div id="compareBody" class="drawer-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Toyo Toys. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

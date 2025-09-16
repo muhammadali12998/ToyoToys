@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toyo Toys – Modern Toys for Kids</title>
+  <meta name="description" content="Toyo Toys: The best toys for kids. Browse categories, add to cart, save to wishlist, leave feedback, read FAQs, and contact us." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-gradients" aria-hidden="true">
+    <span class="g1"></span>
+    <span class="g2"></span>
+    <span class="g3"></span>
+  </div>
+
+  <header class="site-header reveal">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">🎈</span>
+        <span class="name">Toyo <strong>Toys</strong></span>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="product.html">Products</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#location">Location</a>
+      </nav>
+      <div class="actions">
+        <button id="menuToggle" class="icon-btn menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+        <button id="wishlistBtn" class="icon-btn" title="Saved Items">❤<span class="badge" id="wishlistCount">0</span></button>
+        <button id="cartBtn" class="icon-btn" title="Cart">🛒<span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  
+    <section id="hero" class="hero container reveal">
+      <div class="hero-text">
+        <h1>Modern, delightful <span class="gradient-text">toys</span> for kids</h1>
+        <p>Shop by age and interest. Safe shopping, fast delivery, and a fun-filled experience.</p>
+        <div class="hero-cta">
+          <a href="product.html#category" class="btn primary">Browse Categories</a>
+          <a href="product.html#products" class="btn ghost">Popular Products</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="toy-card float-a">🧸</div>
+        <div class="toy-card float-b">🚗</div>
+        <div class="toy-card float-c">🧩</div>
+      </div>
+    </section>
+      <section id="about" class="container section reveal">
+      <div class="about">
+        <div class="about-text">
+          <div class="section-head">
+            <h2>About TOYO Toys</h2>
+            <p>We bring a curated selection of safe, high‑quality toys for kids of every age.</p>
+          </div>
+          <div class="card content">
+            <p>At TOYO Toys, we believe play sparks learning. Our collection spans creative STEM kits, cuddly plush, outdoor fun, puzzles, and more—sourced from top international brands.</p>
+            <p>Browse by brand or age group, save your favorites, compare products, and add to cart with ease.</p>
+          </div>
+        </div>
+        <div class="about-art" aria-hidden="true">
+          <div class="toy-card float-a">🧸</div>
+          <div class="toy-card float-b">🪆</div>
+          <div class="toy-card float-c">🧱</div>
+          <div class="toy-card float-d">🚗</div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="feedback" class="container section reveal">
+      <div class="section-head">
+        <h2>Your Feedback</h2>
+        <p>Tell us about your experience</p>
+      </div>
+      <form id="feedbackForm" class="card form">
+        <div class="rating" aria-label="Rating">
+          <input type="radio" name="rating" id="r5" value="5" />
+          <label for="r5">⭐</label>
+          <input type="radio" name="rating" id="r4" value="4" />
+          <label for="r4">⭐</label>
+          <input type="radio" name="rating" id="r3" value="3" />
+          <label for="r3">⭐</label>
+          <input type="radio" name="rating" id="r2" value="2" />
+          <label for="r2">⭐</label>
+          <input type="radio" name="rating" id="r1" value="1" />
+          <label for="r1">⭐</label>
+        </div>
+        <input type="text" name="name" placeholder="Your name" required />
+        <textarea name="comment" placeholder="Write your feedback" rows="3" required></textarea>
+        <button class="btn primary" type="submit">Submit</button>
+      </form>
+      <div id="feedbackList" class="feedback-list"></div>
+    </section>
+
+    <section id="faq" class="container section reveal">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+        <p>Answers to common questions</p>
+      </div>
+      <div class="accordion" id="faqList">
+        <details>
+          <summary>How long does delivery take?</summary>
+          <div class="acc-content"><p>Usually 2–5 business days, depending on your location.</p></div>
+        </details>
+        <details>
+          <summary>Can I return items?</summary>
+          <div class="acc-content"><p>Yes, unused items can be returned within 7 days.</p></div>
+        </details>
+        <details>
+          <summary>What payment methods do you accept?</summary>
+          <div class="acc-content"><p>Cards, cash on delivery, and digital wallets.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="container section reveal">
+      <div class="section-head">
+        <h2>Contact Us</h2>
+        <p>We're here to help</p>
+      </div>
+      <div class="contact-grid">
+        <div class="info-card card">
+          <h3>Get in touch</h3>
+          <p class="muted">Reach out via email, phone, or visit us at our store.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="ci">📍</span>
+              <div>
+                <strong>Address</strong>
+                <div>123 Market Road, PECHS, Karachi<br>Sindh 75400, Pakistan</div>
+              </div>
+            </li>
+            <li>
+              <span class="ci">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <div><a href="mailto:support@toyotoys.com">support@toyotoys.com</a></div>
+              </div>
+            </li>
+            <li>
+              <span class="ci">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <div>+92 300 0000000</div>
+              </div>
+            </li>
+            <li>
+              <span class="ci">🕒</span>
+              <div>
+                <strong>Hours</strong>
+                <div>Mon–Sat, 10:00–20:00</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <form id="contactForm" class="card form">
+          <div class="two">
+            <input type="text" name="name" placeholder="Name" required />
+            <input type="email" name="email" placeholder="Email" required />
+          </div>
+          <input type="text" name="subject" placeholder="Subject" required />
+          <textarea name="message" placeholder="Message" rows="4" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <div id="contactMsg" class="form-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="location" class="container section reveal">
+      <div class="section-head">
+        <h2>Our Location</h2>
+        <p>Find us in Karachi</p>
+      </div>
+      <div class="location-grid">
+        <div class="loc-info card">
+          <h3>Store Address</h3>
+          <p class="muted">Visit our store or navigate using the map.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="ci">📍</span>
+              <div>
+                <strong>TOYO Toys</strong>
+                <div>123 Market Road, PECHS, Karachi<br>Sindh 75400, Pakistan</div>
+              </div>
+            </li>
+            <li>
+              <span class="ci">🕒</span>
+              <div>
+                <strong>Hours</strong>
+                <div>Mon–Sat, 10:00–20:00</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="map-embed card">
+          <iframe
+            title="TOYO Toys Map"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=PECHS,Karachi&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="drawer" aria-hidden="true" aria-labelledby="cartTitle" role="dialog">
+    <div class="drawer-header">
+      <h3 id="cartTitle">Your Cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close">✕</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="total">
+        <span>Total:</span>
+        <strong id="cartTotal">₨0</strong>
+      </div>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <dialog id="wishlistModal" class="modal">
+    <div class="drawer-header">
+      <h3>Saved Toys</h3>
+      <button class="icon-btn" id="closeWishlist" aria-label="Close">✕</button>
+    </div>
+    <div id="wishlistItems" class="drawer-body"></div>
+  </dialog>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Toyo Toys. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
